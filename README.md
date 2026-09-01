@@ -1,4 +1,4 @@
-# Pickup School System
+# PickUp School System
 
 > A school-dismissal workflow project designed to make student pickup safer, clearer, and more efficient.
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-Pickup School System began with a real operational problem: school staff were coordinating dismissal through handwritten vehicle signs, walkie-talkies, multiple pickup lanes, and manual student verification. The process depended heavily on verbal communication and became harder during traffic congestion or extreme weather.
+PickUp School System began with a real operational problem: school staff were coordinating dismissal through handwritten vehicle signs, walkie-talkies, multiple pickup lanes, and manual student verification. The process depended heavily on verbal communication and became harder during traffic congestion or extreme weather.
 
 I identified the workflow, documented its requirements, modeled the domain, and began building a full-stack application to support a safer digital pickup process.
 
@@ -120,7 +120,7 @@ This public repository is a portfolio case study. It intentionally contains no a
 
 - [`docs/case-study.md`](docs/case-study.md) — project reasoning and development approach
 - [`docs/demo-plan.md`](docs/demo-plan.md) — safe portfolio demo outline
-- [`screenshots/README.md`](screenshots/README.md) — planned evidence for the finished UI
+- [`screenshots/README.md`](screenshots/README.md) — complete UI concept mockup gallery
 - [`NOTICE.md`](NOTICE.md) — copyright and usage notice
 
 ## Demo and code review
@@ -134,4 +134,4 @@ The implementation repository is private. Source-code review may be provided ind
 **Fabianett Salas Ibarra**  
 Entry-level Business Analyst · Software Developer · IT / Networking Professional
 
-LinkedIn and portfolio links will be added before publication.
+[LinkedIn](https://www.linkedin.com/in/fabianett-salas-ibarra/) · [Portfolio](https://gamma.app/docs/Fabianett-Salas-Ibarra-308spn7mgr9063j)
