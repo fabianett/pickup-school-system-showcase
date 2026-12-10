@@ -1,41 +1,50 @@
-# UI Concept Mockup Gallery
+# PickUp School System Gallery
 
-> **Important:** These images are design concepts, not screenshots of the live application.
+## Working prototype
 
-I developed these mockups to explore and communicate the intended Pickup School System workflow before completing the production interface. They visualize documented requirements such as family check-in, sibling readiness, staff queues, expected vehicles, physical-pass verification, exceptions, and outdoor readability.
+These captures follow a fictional family with two students through the pickup workflow.
 
-Every person, family, code, vehicle, date, and scenario shown below is fictional demonstration data.
+### 1. School Office
 
-## Parent pickup status
+The office selects the students the guardian account can access.
 
-Shows the parent-facing checked-in state, fictional pickup reference, vehicle, sibling readiness, and reminder that the physical Pickup Pass remains required.
+![School Office shows the two students selected for the guardian invitation](prototype/01-school-office.webp)
 
-![Parent pickup status concept mockup](01-parent-pickup-status-mockup.png)
+### 2. Guardian check-in
 
-## Dismissal-zone readiness
+The guardian sees where and when to check in. Vehicle details are optional and the on-screen pickup code is for reference.
 
-Explores a focused, role-appropriate view for staff preparing individual students before pickup.
+![Guardian view before check-in at the designated pickup point](prototype/02-guardian-check-in.webp)
 
-![Dismissal-zone readiness concept mockup](02-dismissal-zone-readiness-mockup.png)
+### 3. Dismissal Zone
 
-## Staff dismissal dashboard
+One family has two students and separate readiness states. The family is only partially ready after the first student is marked ready.
 
-Explores a wide dashboard for scanning family groups, sibling readiness, vehicles, and current queue status.
+![Dismissal Zone shows one of the two siblings ready](prototype/03-dismissal-zone.webp)
 
-![Staff dismissal dashboard concept mockup](03-staff-dismissal-dashboard-mockup.png)
+### 4. Car Line verification
 
-## Outdoor pickup queue
+Both students are ready. Staff confirm the physical tag match and that the expected students are in the vehicle.
 
-Explores large touch targets, strong contrast, and glanceable states for staff working outdoors.
+![Car Line shows both students ready and the two staff confirmations](prototype/04-car-line-verification.webp)
 
-![Outdoor staff pickup queue concept mockup](04-staff-pickup-queue-mockup.png)
+### 5. Pickup completed
 
-## Carline action view
+The app confirms completion and removes the family from the active queue.
 
-Explores the final staff action screen, including student readiness, expected vehicle, physical-pass verification, and exception handling.
+![Pickup completed confirmation and an empty active queue](prototype/05-pickup-completed.webp)
 
-![Carline action view concept mockup](05-carline-action-view-mockup.png)
+## Physical workflow concepts
 
-## Evidence policy
+| Concept | Purpose |
+|---|---|
+| [Pickup Check-In Point sign](concepts/pickup-check-in-point-sign.webp) | Shows families where to check in while stopped. |
+| [Sample physical car tag](concepts/family-pickup-tag-m02.webp) | Shows the fictional M02 tag that staff would compare with the pickup record at the vehicle. |
 
-Future images captured from the working application will be stored and labeled separately as **implementation screenshots**. No image will be presented as implemented functionality until that workflow is operational and verified.
+## Early interface concepts
+
+- [Guardian pickup status](01-parent-pickup-status-mockup.png)
+- [Dismissal Zone readiness](02-dismissal-zone-readiness-mockup.png)
+- [Staff dismissal dashboard](03-staff-dismissal-dashboard-mockup.png)
+- [Outdoor pickup queue](04-staff-pickup-queue-mockup.png)
+- [Car Line verification](05-carline-action-view-mockup.png)

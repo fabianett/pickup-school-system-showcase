@@ -1,60 +1,17 @@
-# Safe Portfolio Demo Plan
+# Portfolio Prototype Walkthrough
 
-## Goal
+Use a fictional family with two siblings to show how the school, guardian, and staff coordinate pickup while preserving the physical car-tag check.
 
-Create a two-to-four-minute demonstration that proves the workflow and my technical reasoning without exposing the private repository or real school information.
+| Step | What to show |
+|---|---|
+| **School Office** | Select the two students a guardian may access and create the demo invitation. |
+| **Pickup Check-In Point** | Show the proposed sign. Demonstrate guardian check-in while stopped, leaving vehicle details blank. |
+| **Dismissal Zone** | Mark the siblings ready one at a time. Show the transition from **1 of 2 ready** to **2 of 2 ready**. |
+| **Car Line** | Show the fictional physical tag, confirm the match, and confirm that both students are in the vehicle. |
+| **Completion** | Mark pickup complete and show the family leaving the active queue. |
 
-## Fictional demo data
+If time allows, show how staff register an arrival when a guardian has the physical tag but did not check in. A missing or mismatched tag follows the school office’s verification procedure.
 
-Use invented records only:
+Use fictional data throughout. Keep activation links, passwords, browser account details, and private repository information out of the recording.
 
-- Fictional school name and branding
-- Fictional parent or guardian
-- Fictional students and grades
-- Fictional vehicle make, model, color, and plate
-- Fictional pickup code
-- No copied school roster, map, internal procedure, or staff information
-
-## Recording sequence
-
-1. **Problem — 20 seconds**  
-   Explain the manual signs-and-walkie-talkies process and the coordination issue.
-
-2. **Parent check-in — 25 seconds**  
-   Show a fictional family beginning pickup.
-
-3. **Virtual queue — 30 seconds**  
-   Show what authorized staff can see and how siblings are grouped.
-
-4. **Preparation and vehicle — 30 seconds**  
-   Show student readiness plus the expected vehicle and pickup location.
-
-5. **Physical verification — 25 seconds**  
-   Explain that staff still verify the physical credential and expected vehicle.
-
-6. **Completion — 20 seconds**  
-   Mark the pickup complete and show the resulting status.
-
-7. **Technical summary — 30 seconds**  
-   Briefly identify the stack, data model, migrations, automated tests, and private-source policy.
-
-## Screenshots to capture
-
-- Parent check-in
-- Staff queue dashboard
-- Family with multiple students
-- Student-ready status
-- Expected vehicle and pickup location
-- Physical-verification confirmation
-- Completed-pickup state
-- One sanitized test-results or build-results image, with local paths and identifiers cropped
-
-## Before publishing
-
-- Confirm every visible person, school, vehicle, code, and address is fictional.
-- Hide the browser's bookmarks, account avatar, email, repository URL, and notifications.
-- Crop terminal usernames, local file paths, connection strings, and machine information.
-- Do not show the private repository's file tree or scroll through source code.
-- Do not include GitHub issue details that reveal security design or future vulnerabilities.
-- Add captions so a recruiter can understand the workflow without audio.
-
+[Prototype screenshots and physical workflow concepts](../screenshots/README.md)
